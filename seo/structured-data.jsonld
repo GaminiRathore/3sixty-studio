@@ -1,0 +1,157 @@
+{
+  "_comment": "3sixty Studio — Schema.org JSON-LD. Covers all required types: BeautySalon, MedicalBusiness, LocalBusiness, Review/AggregateRating, FAQPage, BreadcrumbList. The business node (1) is sitewide (base layout). Nodes 2 and 3 are PER-PAGE examples — generate them dynamically. Replace https://www.3sixtystudio.com with the production domain and fill real review data. Validate at search.google.com/test/rich-results.",
+
+  "@context": "https://schema.org",
+  "@graph": [
+
+    {
+      "_comment": "1 — SITEWIDE business node. The @type array makes one entity simultaneously a LocalBusiness, BeautySalon, and MedicalBusiness (both inherit LocalBusiness).",
+      "@type": ["BeautySalon", "MedicalBusiness", "LocalBusiness"],
+      "@id": "https://www.3sixtystudio.com/#business",
+      "name": "3sixty Studio — Salon & Aesthetics",
+      "alternateName": "3sixty Degree Salon & Aesthetic Clinic",
+      "url": "https://www.3sixtystudio.com/",
+      "logo": "https://www.3sixtystudio.com/logo.png",
+      "image": "https://www.3sixtystudio.com/og/default.jpg",
+      "description": "360° beauty under one roof — salon, aesthetic clinic and wellness services for women in Taltala, Kolkata.",
+      "telephone": "+91-7003815089",
+      "priceRange": "₹₹",
+      "currenciesAccepted": "INR",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Ground Floor, Flat No. G/B, 8 Elliot Road, beside Loreto Day School, Taltala",
+        "addressLocality": "Kolkata",
+        "addressRegion": "West Bengal",
+        "postalCode": "700016",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "_comment": "Fill exact lat/long from Google Maps for the Elliot Rd location.",
+        "latitude": "22.5560",
+        "longitude": "88.3617"
+      },
+      "areaServed": { "@type": "City", "name": "Kolkata" },
+      "audience": { "@type": "PeopleAudience", "suggestedGender": "female", "suggestedMinAge": 18 },
+      "sameAs": [
+        "https://www.instagram.com/3sixty_studio_salon_aesthetics/"
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "_comment": "Confirm real hours with the client before publishing.",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "10:00",
+          "closes": "20:00"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "_comment": "Five categories: Facial Care, Hair Care, Makeup, Aesthetics (clinical/MedicalProcedure), Weight Loss.",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Facial Care",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hydrafacial" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Classic Facial" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Skin Brightening Facial" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "De-Tan Treatment" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Eyelash Extensions" } }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Hair Care",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Haircut" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hair Spa" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hair Colour" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hair Extensions" } }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Makeup",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bridal Makeup" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Party Makeup" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Engagement Makeup" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "HD Makeup" } }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Aesthetics",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Acne Treatment" } },
+              { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Melasma Treatment" } },
+              { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Hair Loss Treatment" } },
+              { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Mole Removal" } }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Weight Loss",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Weight Loss Program" } }
+            ]
+          }
+        ]
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "_comment": "USE REAL NUMBERS ONLY. Pull from Google Business Profile. Remove this block entirely if there are no genuine reviews to show on the page.",
+        "ratingValue": "4.9",
+        "reviewCount": "87",
+        "bestRating": "5"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "_comment": "Mark up only reviews actually displayed on the page; keep them genuine.",
+          "author": { "@type": "Person", "name": "Priya S." },
+          "datePublished": "2026-05-12",
+          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+          "reviewBody": "Wonderful experience — my hair and skin have never looked better. Truly 360° care."
+        }
+      ]
+    },
+
+    {
+      "_comment": "2 — PER-PAGE BreadcrumbList. Services is a single page with in-page anchor sections (#facial-care, #hair-care, #makeup, #aesthetics, #weight-loss), not separate URLs — so the breadcrumb stops at Services.",
+      "@type": "BreadcrumbList",
+      "@id": "https://www.3sixtystudio.com/services#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.3sixtystudio.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.3sixtystudio.com/services" }
+      ]
+    },
+
+    {
+      "_comment": "3 — PER-PAGE FAQPage. Only include Q&As that are VISIBLE on that page. The /services page covers all five categories in one FAQ block.",
+      "@type": "FAQPage",
+      "@id": "https://www.3sixtystudio.com/services#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need a consultation before an aesthetic treatment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We begin every aesthetic treatment with a personal consultation to assess your skin and recommend the right plan for you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book an appointment at 3sixty Studio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can book through the form on our Contact page, message us on WhatsApp at +91 70038 15089, or call us directly."
+          }
+        }
+      ]
+    }
+
+  ]
+}

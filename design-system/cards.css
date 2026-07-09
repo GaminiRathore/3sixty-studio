@@ -1,0 +1,124 @@
+/* ============================================================================
+   3SIXTY — Cards
+   Surfaces for services (Salon · Aesthetic · Wellness), offers, testimonials.
+   ============================================================================ */
+
+/* --- Base card ------------------------------------------------------------- */
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-default);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition:
+    transform  var(--duration-base) var(--ease-emphasis),
+    box-shadow var(--duration-base) var(--ease-standard),
+    border-color var(--duration-base) var(--ease-standard);
+}
+
+.card__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--duration-slow) var(--ease-emphasis);
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--padding-card);
+}
+
+.card__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: var(--weight-semibold);
+  line-height: var(--lh-snug);
+  color: var(--text-primary);
+  margin: 0;
+}
+.card__text {
+  font-size: var(--fs-body);
+  line-height: var(--lh-relaxed);
+  color: var(--text-secondary);
+  margin: 0;
+}
+.card__footer {
+  margin-top: auto;
+  padding-top: var(--space-2);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* --- Interactive (whole card is a link / hoverable) ------------------------ */
+.card--interactive { cursor: pointer; }
+.card--interactive:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--border-brand);
+}
+.card--interactive:hover .card__media img { transform: scale(1.05); }
+.card--interactive:focus-within {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+/* --- Elevated (no border, floats) ----------------------------------------- */
+.card--elevated {
+  border-color: transparent;
+  box-shadow: var(--shadow-md);
+}
+
+/* --- Service card: gold top accent rule (Salon/Aesthetic/Wellness) -------- */
+.card--service { border-top: 3px solid var(--gold-400); }
+
+/* --- Inverse card: dark, gilded hairline (for hero / featured offers) ------ */
+.card--inverse {
+  background: var(--surface-inverse);
+  border-color: var(--border-on-inverse);
+  box-shadow: var(--shadow-lg);
+}
+.card--inverse .card__title { color: var(--text-on-inverse); }
+.card--inverse .card__text  { color: var(--text-on-inverse-muted); }
+
+/* --- Image-overlay card: text sits over a darkened photo ------------------- */
+.card--overlay { position: relative; }
+.card--overlay .card__media { aspect-ratio: 3 / 4; }
+.card--overlay .card__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(35, 31, 32, 0) 35%,
+    rgba(35, 31, 32, 0.85) 100%
+  );
+}
+.card--overlay .card__body {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 1;
+}
+.card--overlay .card__title { color: var(--cream-50); }
+.card--overlay .card__text  { color: var(--ink-200); }
+
+/* --- Quiet card: flat surface, for stats / simple feature blocks ----------- */
+.card--quiet {
+  background: var(--surface-sunken);
+  border-color: transparent;
+  box-shadow: none;
+}
+
+/* --- Padding modifier ------------------------------------------------------ */
+.card--pad-lg .card__body { padding: var(--padding-card-lg); }

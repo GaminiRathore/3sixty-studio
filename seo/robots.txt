@@ -1,0 +1,11 @@
+# 3sixty Studio — robots.txt
+# Replace the host below with the production domain before deploy.
+
+User-agent: *
+Allow: /
+
+# Keep post-conversion + utility pages out of the index
+Disallow: /thank-you
+Disallow: /404
+
+Sitemap: https://www.3sixtystudio.com/sitemap.xml

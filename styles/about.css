@@ -1,0 +1,192 @@
+/* ── About page styles ─────────────────────────────────────── */
+
+/* Founder split layout */
+.about-founder__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-12);
+  align-items: start;
+}
+
+@media (min-width: 768px) {
+  .about-founder__grid {
+    grid-template-columns: 420px 1fr;
+    gap: var(--space-16);
+    align-items: center;
+  }
+}
+
+/* Image + floating badge */
+.about-founder__image-wrap {
+  position: relative;
+}
+
+.about-founder__img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 4 / 5;
+}
+
+.about-founder__badge {
+  position: absolute;
+  bottom: var(--space-6);
+  right: calc(-1 * var(--space-4));
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  max-width: 220px;
+  font-size: var(--fs-small);
+  line-height: var(--lh-snug);
+}
+
+@media (max-width: 767px) {
+  .about-founder__badge {
+    right: var(--space-3);
+    bottom: var(--space-3);
+  }
+}
+
+.about-founder__badge-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+/* Content */
+.about-founder__intro {
+  font-family: var(--font-display);
+  font-size: var(--fs-body-lg);
+  font-style: italic;
+  line-height: var(--lh-snug);
+  color: var(--text-primary);
+  margin: var(--space-4) 0 var(--space-5);
+}
+
+.about-founder__content p {
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-4);
+  line-height: var(--lh-relaxed);
+}
+
+.about-founder__cta {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  margin-top: var(--space-8);
+}
+
+/* Timeline milestones */
+.about-milestones {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-8) 0 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.about-milestones__item {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-4);
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.about-milestones__year {
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-weight: var(--weight-bold);
+  color: var(--gold-400);
+  flex: 0 0 60px;
+}
+
+.about-milestones__label {
+  font-size: var(--fs-small);
+  color: var(--text-secondary);
+}
+
+/* Awards section */
+.about-awards__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  margin-top: var(--space-10);
+}
+
+@media (min-width: 640px) {
+  .about-awards__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.about-award {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-5);
+  padding: var(--space-7);
+}
+
+.about-award__icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.about-award__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-body-lg);
+  font-weight: var(--weight-semibold);
+  color: var(--gold-400);
+  margin: 0 0 var(--space-2);
+}
+
+.about-award__detail {
+  font-size: var(--fs-small);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Team section */
+.about-team__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .about-team__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.about-team__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-8) var(--space-7);
+  gap: var(--space-5);
+}
+
+.about-team__avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--surface-tinted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-team__name {
+  font-family: var(--font-display);
+  font-size: var(--fs-h4);
+  margin: 0 0 var(--space-1);
+}
+
+.about-team__role {
+  margin-bottom: 0;
+}

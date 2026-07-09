@@ -1,0 +1,322 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About | 3sixty Studio — Salon & Aesthetics, Kolkata</title>
+  <meta name="description" content="Meet Tahsin Firdous — certified international medical aesthetician, founder of 3sixty Studio, and IDA Best Cosmetologist award winner." />
+  <meta name="theme-color" content="#231F20" />
+  <link rel="canonical" href="https://www.3sixtystudio.com/about" />
+
+  <!-- OG -->
+  <meta property="og:title" content="About | 3sixty Studio" />
+  <meta property="og:description" content="Meet Tahsin Firdous — certified international medical aesthetician and founder of 3sixty Studio, Kolkata." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.3sixtystudio.com/about" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="/assets/logo.png" />
+
+  <!-- Design system + site styles -->
+  <link rel="stylesheet" href="/design-system/tokens.css" />
+  <link rel="stylesheet" href="/design-system/typography.css" />
+  <link rel="stylesheet" href="/design-system/buttons.css" />
+  <link rel="stylesheet" href="/design-system/cards.css" />
+  <link rel="stylesheet" href="/design-system/animations.css" />
+  <link rel="stylesheet" href="/design-system/breakpoints.css" />
+  <link rel="stylesheet" href="/styles/site.css" />
+  <link rel="stylesheet" href="/styles/about.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" data-header>
+    <div class="container nav">
+      <a class="nav__logo" href="/" aria-label="3sixty Studio home">
+        <img src="/assets/logo.png" alt="" width="72" height="72" />
+        <span class="nav__logo-text">3sixty Studio<small>Salon &amp; Aesthetics</small></span>
+      </a>
+      <nav class="nav__menu" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="/">Home</a></li>
+          <li class="nav__item--has-menu">
+            <a class="nav__link" href="/services" data-dropdown-toggle aria-expanded="false" aria-haspopup="true">
+              Services <span class="nav__caret" aria-hidden="true">▾</span>
+            </a>
+            <ul class="nav__dropdown">
+              <li><a href="/services#facial-care">Facial Care</a></li>
+              <li><a href="/services#hair-care">Hair Care</a></li>
+              <li><a href="/services#makeup">Makeup</a></li>
+              <li><a href="/services#aesthetics">Aesthetics</a></li>
+              <li><a href="/services#weight-loss">Weight Loss</a></li>
+            </ul>
+          </li>
+          <li><a class="nav__link nav__link--active" href="/about" aria-current="page">About</a></li>
+          <li><a class="nav__link" href="/gallery">Gallery</a></li>
+          <li><a class="nav__link" href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__icon-link" href="https://wa.me/917003815089?text=Hi%203sixty%2C%20I%27d%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M.06 24l1.7-6.2A11.9 11.9 0 1 1 12 24a11.9 11.9 0 0 1-5.9-1.6L.06 24zM6.6 20.1l.4.2a9.9 9.9 0 1 0-3.4-3.4l.2.4-1 3.7 3.8-1zM17.5 14.3c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.4.1-.6l.4-.4.2-.4a.5.5 0 0 0 0-.5l-.8-1.9c-.2-.5-.4-.4-.5-.5h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1c0 1.2.9 2.4 1 2.6s1.7 2.7 4.2 3.8c2.1.9 2.5.7 3 .7s1.5-.6 1.7-1.2.2-1.1.2-1.2z"/></svg>
+        </a>
+        <a class="btn btn--primary" href="/contact">Book Now</a>
+      </div>
+      <button class="nav__toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== MOBILE MENU ===================== -->
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+    <div class="mobile-menu__head">
+      <span class="nav__logo-text" style="color:var(--cream-100)">3sixty Studio</span>
+      <button class="mobile-menu__close" type="button" data-menu-close aria-label="Close menu">&times;</button>
+    </div>
+    <nav aria-label="Mobile">
+      <ul class="mobile-menu__list">
+        <li><a href="/">Home</a></li>
+        <li><a href="/services">Services</a>
+          <ul class="mobile-menu__sub">
+            <li><a href="/services#facial-care">Facial Care</a></li>
+            <li><a href="/services#hair-care">Hair Care</a></li>
+            <li><a href="/services#makeup">Makeup</a></li>
+            <li><a href="/services#aesthetics">Aesthetics</a></li>
+            <li><a href="/services#weight-loss">Weight Loss</a></li>
+          </ul>
+        </li>
+        <li><a href="/about" aria-current="page">About</a></li>
+        <li><a href="/gallery">Gallery</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__actions">
+      <a class="btn btn--primary btn--block" href="/contact">Book Now</a>
+      <a class="btn btn--secondary btn--on-inverse btn--block" href="https://wa.me/917003815089?text=Hi%203sixty%2C%20I%27d%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li aria-current="page">About</li>
+          </ol>
+        </nav>
+        <p class="ds-eyebrow">Our Story</p>
+        <h1 class="ds-h1" style="margin:var(--space-3) 0 var(--space-4)">The face behind<br /><em>3sixty Studio</em></h1>
+        <p class="ds-body-lg ds-text-secondary">Passion, international training, and a commitment to making every woman feel extraordinary.</p>
+      </div>
+    </section>
+
+    <!-- ===================== FOUNDER STORY ===================== -->
+    <section class="section about-founder">
+      <div class="container">
+        <div class="about-founder__grid">
+
+          <div class="about-founder__image-wrap">
+            <img
+              src="/assets/img/3sixty_about.webp"
+              alt="Tahsin Firdous, founder of 3sixty Studio"
+              class="about-founder__img"
+              width="600" height="750"
+              loading="lazy"
+            />
+            <!-- Floating credential card -->
+            <div class="about-founder__badge card card--elevated">
+              <span class="about-founder__badge-icon" aria-hidden="true">🎓</span>
+              <div>
+                <strong>Certified International<br />Medical Aesthetician</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-founder__content">
+            <p class="ds-eyebrow">Founder &amp; Director</p>
+            <h2 class="ds-h2">Tahsin Firdous</h2>
+
+            <p class="about-founder__intro">I started my journey in beauty in 2020 with a single, unwavering passion — helping women look and feel their absolute best.</p>
+
+            <p>As I worked with more clients I realised the demand for advanced aesthetic treatments was growing. So I travelled to <strong>Thailand</strong> and <strong>South Korea</strong> to enhance my skills and bring internationally inspired treatments back to Kolkata. Later I completed my training and became a <strong>Certified International Medical Aesthetician</strong>.</p>
+
+            <p>I also conduct professional trainings in <strong>cosmetology</strong>, <strong>hairdressing</strong>, and <strong>beautician courses</strong>, mentoring the next generation of beauty professionals.</p>
+
+            <p>I founded <strong>3sixty Salon &amp; Aesthetic Clinic</strong> in 2023 — and since then, there has been no looking back.</p>
+
+            <div class="about-founder__cta">
+              <a class="btn btn--primary" href="/contact">Book a consultation</a>
+              <a class="btn btn--secondary" href="/services">Explore services</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== AWARDS ===================== -->
+    <section class="section about-awards" style="background:var(--surface-inverse)">
+      <div class="container">
+        <div class="section__header" style="text-align:center">
+          <p class="ds-eyebrow ds-eyebrow--on-inverse">Recognition</p>
+          <h2 class="ds-h2" style="color:var(--cream-100)">Awards &amp; Accolades</h2>
+        </div>
+        <div class="about-awards__grid">
+
+          <article class="card card--elevated about-award">
+            <div class="about-award__icon" aria-hidden="true">🏆</div>
+            <div class="about-award__body">
+              <h3 class="about-award__title">IDA Best Cosmetologist</h3>
+              <p class="about-award__detail">Indian Dermatology Award — presented by <strong>Shilpa Shetty</strong></p>
+            </div>
+          </article>
+
+          <article class="card card--elevated about-award">
+            <div class="about-award__icon" aria-hidden="true">⭐</div>
+            <div class="about-award__body">
+              <h3 class="about-award__title">Women Power Award</h3>
+              <p class="about-award__detail">Recognising outstanding women entrepreneurs in the wellness industry</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TEAM / EXPERTS ===================== -->
+    <section class="section about-team">
+      <div class="container">
+        <div class="section__header" style="text-align:center; margin-bottom:var(--space-10)">
+          <p class="ds-eyebrow">Our Experts</p>
+          <h2 class="ds-h2">In safe, qualified hands</h2>
+          <p class="ds-body-lg ds-text-secondary" style="max-width:540px;margin:var(--space-4) auto 0">At 3sixty Studio every advanced procedure is carried out by a credentialled specialist.</p>
+        </div>
+        <div class="about-team__grid">
+
+          <article class="card card--elevated about-team__card">
+            <div class="about-team__avatar" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="32" cy="32" r="32" fill="var(--gold-400)" opacity="0.15"/>
+                <circle cx="32" cy="26" r="10" fill="var(--gold-400)" opacity="0.6"/>
+                <ellipse cx="32" cy="52" rx="16" ry="10" fill="var(--gold-400)" opacity="0.4"/>
+              </svg>
+            </div>
+            <div class="about-team__info">
+              <h3 class="about-team__name">Dr. Shivangi</h3>
+              <p class="about-team__role ds-eyebrow" style="margin-bottom:var(--space-3)">Qualified Dermatologist</p>
+              <p class="ds-text-secondary" style="font-size:var(--fs-small)">All injectable procedures — including Botox, fillers, and skin boosters — are performed exclusively by Dr. Shivangi, ensuring clinical safety and precision.</p>
+            </div>
+          </article>
+
+          <article class="card card--elevated about-team__card">
+            <div class="about-team__avatar" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="32" cy="32" r="32" fill="var(--gold-400)" opacity="0.15"/>
+                <circle cx="32" cy="26" r="10" fill="var(--gold-400)" opacity="0.6"/>
+                <ellipse cx="32" cy="52" rx="16" ry="10" fill="var(--gold-400)" opacity="0.4"/>
+              </svg>
+            </div>
+            <div class="about-team__info">
+              <h3 class="about-team__name">Dt. Sayaeeda</h3>
+              <p class="about-team__role ds-eyebrow" style="margin-bottom:var(--space-3)">Registered Dietitian</p>
+              <p class="ds-text-secondary" style="font-size:var(--fs-small)">Personalised nutrition and wellness guidance is provided by Dt. Sayaeeda, tailoring programmes to each client's unique body and goals.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="section" style="background:var(--surface-tinted);text-align:center">
+      <div class="container" style="max-width:600px">
+        <p class="ds-eyebrow">Ready to begin?</p>
+        <h2 class="ds-h2">Experience 360&deg; beauty for yourself</h2>
+        <p class="ds-body-lg ds-text-secondary" style="margin:var(--space-4) 0 var(--space-8)">Book a consultation and let us craft a treatment plan personalised just for you.</p>
+        <div style="display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap">
+          <a class="btn btn--primary btn--lg" href="/contact">Book an appointment</a>
+          <a class="btn btn--secondary btn--lg" href="https://wa.me/917003815089?text=Hi%203sixty%2C%20I%27d%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">WhatsApp Us</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <a class="nav__logo" href="/" aria-label="3sixty Studio home">
+            <img src="/assets/logo.png" alt="" width="72" height="72" />
+            <span class="nav__logo-text" style="color:var(--cream-100)">3sixty Studio</span>
+          </a>
+          <p class="footer__brand-text">360&deg; beauty under one roof &mdash; salon, aesthetic clinic and wellness for women in Taltala, Kolkata.</p>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/3sixty_studio_salon_aesthetics/" target="_blank" rel="noopener" aria-label="3sixty on Instagram">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://wa.me/917003815089" target="_blank" rel="noopener" aria-label="3sixty on WhatsApp">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M.06 24l1.7-6.2A11.9 11.9 0 1 1 12 24a11.9 11.9 0 0 1-5.9-1.6L.06 24zM6.6 20.1l.4.2a9.9 9.9 0 1 0-3.4-3.4l.2.4-1 3.7 3.8-1z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/gallery">Gallery</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="/services#facial-care">Facial Care</a></li>
+            <li><a href="/services#hair-care">Hair Care</a></li>
+            <li><a href="/services#makeup">Makeup</a></li>
+            <li><a href="/services#aesthetics">Aesthetics</a></li>
+            <li><a href="/services#weight-loss">Weight Loss</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Visit</h4>
+          <dl class="footer__contact">
+            <dt>Address</dt>
+            <dd><address style="font-style:normal">8 Elliot Road, beside Loreto Day School,<br />Taltala, Kolkata, WB 700016</address></dd>
+            <dt>Phone</dt>
+            <dd><a href="tel:+917003815089">+91 70038 15089</a></dd>
+            <dt>Hours</dt>
+            <dd>Tue &ndash; Sun &middot; Sat 9 AM &ndash; 9 PM &middot; Other days 12 PM &ndash; 9 PM</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="footer__bar">
+        <p>&copy; <span data-year>2026</span> 3sixty Studio. All rights reserved. &nbsp;·&nbsp; Website by <strong>The MotherMind Lab</strong></p>
+        <nav aria-label="Legal">
+          <a href="/privacy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/917003815089?text=Hi%203sixty%2C%20I%27d%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.06 24l1.7-6.2A11.9 11.9 0 1 1 12 24a11.9 11.9 0 0 1-5.9-1.6L.06 24zM6.6 20.1l.4.2a9.9 9.9 0 1 0-3.4-3.4l.2.4-1 3.7 3.8-1zM17.5 14.3c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.4.1-.6l.4-.4.2-.4a.5.5 0 0 0 0-.5l-.8-1.9c-.2-.5-.4-.4-.5-.5h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1c0 1.2.9 2.4 1 2.6s1.7 2.7 4.2 3.8c2.1.9 2.5.7 3 .7s1.5-.6 1.7-1.2.2-1.1.2-1.2z"/></svg>
+  </a>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

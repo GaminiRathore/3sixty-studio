@@ -1,0 +1,56 @@
+<!-- ============================================================================
+     3sixty Studio — <head> META TEMPLATE
+     Copy into each page's <head>. Replace {{TOKENS}} per page from the meta
+     matrix in docs/website-architecture.md §8.1. All URLs absolute.
+     ============================================================================ -->
+
+<!-- Core -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{{META_TITLE}}</title>
+<meta name="description" content="{{META_DESCRIPTION}}" />
+<meta name="theme-color" content="#231F20" />
+
+<!-- Canonical (self-referencing, absolute) -->
+<link rel="canonical" href="https://www.3sixtystudio.com{{PATH}}" />
+
+<!-- Robots — public pages index,follow ; use noindex,follow on /thank-you etc. -->
+<meta name="robots" content="{{ROBOTS|index,follow}}" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="3sixty Studio" />
+<meta property="og:locale" content="en_IN" />
+<meta property="og:title" content="{{META_TITLE}}" />
+<meta property="og:description" content="{{META_DESCRIPTION}}" />
+<meta property="og:url" content="https://www.3sixtystudio.com{{PATH}}" />
+<meta property="og:image" content="https://www.3sixtystudio.com/og/{{OG_IMAGE|default.jpg}}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="3sixty Studio — Salon & Aesthetic Clinic, Kolkata" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="{{META_TITLE}}" />
+<meta name="twitter:description" content="{{META_DESCRIPTION}}" />
+<meta name="twitter:image" content="https://www.3sixtystudio.com/og/{{OG_IMAGE|default.jpg}}" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<!-- Favicons -->
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+<!-- Design system -->
+<link rel="stylesheet" href="/design-system/tokens.css" />
+<link rel="stylesheet" href="/design-system/typography.css" />
+<link rel="stylesheet" href="/design-system/buttons.css" />
+<link rel="stylesheet" href="/design-system/cards.css" />
+<link rel="stylesheet" href="/design-system/animations.css" />
+
+<!-- Structured data: sitewide business node goes in the base layout;
+     per-page Breadcrumb + FAQ JSON-LD injected per page. See seo/structured-data.jsonld -->
