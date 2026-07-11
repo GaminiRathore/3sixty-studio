@@ -183,6 +183,40 @@ body.no-scroll { overflow: hidden; }
 .hero__lead { color: var(--cream-200); font-size: var(--fs-body-lg); line-height: var(--lh-relaxed); max-width: 50ch; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-8); }
 
+/* Mobile only: header bleeds over the hero, smaller hero text */
+@media (max-width: 767px) {
+  /* Fixed header overlapping the hero image */
+  .site-header { position: fixed; top: 0; left: 0; right: 0; }
+  /* Transparent + light nav content while over the dark hero (before scroll).
+     :not(.is-scrolled) raises specificity so it reliably wins over the base rule. */
+  .site-header:not(.is-scrolled) {
+    /* subtle top-down scrim keeps light nav content legible over bright image areas
+       while still bleeding into the hero (no hard bar) */
+    background: linear-gradient(to bottom, rgba(35,31,32,0.50) 0%, rgba(35,31,32,0) 100%);
+    backdrop-filter: none;
+    border-bottom-color: transparent;
+  }
+  .site-header:not(.is-scrolled) .nav__logo-text {
+    color: var(--cream-100);
+    text-shadow: 0 1px 4px rgba(35,31,32,0.55);
+  }
+  .site-header:not(.is-scrolled) .nav__toggle { border-color: rgba(243,240,230,0.55); }
+  .site-header:not(.is-scrolled) .nav__toggle span { background: var(--cream-100); }
+  /* Restore a solid header once the user scrolls past the hero */
+  .site-header.is-scrolled {
+    background: color-mix(in srgb, var(--surface-canvas) 96%, transparent);
+    backdrop-filter: saturate(140%) blur(10px);
+  }
+  /* No dark overlay on the hero image — rely on text-shadow for legibility */
+  .hero::after { background: none; }
+  .hero__copy { text-shadow: 0 1px 4px rgba(0,0,0,0.7), 0 2px 14px rgba(35,31,32,0.8); }
+  /* Smaller, tighter hero text so more of the image shows through */
+  .hero__eyebrow, .hero .ds-eyebrow { font-size: 0.7rem; }
+  .hero__title { font-size: clamp(1.5rem, 1.05rem + 2.4vw, 1.9rem); margin: var(--space-2) 0; }
+  .hero__lead { font-size: var(--fs-small); line-height: var(--lh-snug); }
+  .hero__actions { margin-top: var(--space-5); }
+}
+
 @media (min-width: 768px) {
   .hero { align-items: center; min-height: 600px; }
   .hero__bg img { object-position: center 25%; }
@@ -221,7 +255,7 @@ body.no-scroll { overflow: hidden; }
 }
 .testi-track__inner {
   display: flex; gap: var(--space-5); width: max-content;
-  animation: testi-marquee 50s linear infinite;
+  animation: testi-marquee 69s linear infinite;
 }
 .testi-track:hover .testi-track__inner { animation-play-state: paused; }
 @keyframes testi-marquee {
@@ -278,6 +312,8 @@ body.no-scroll { overflow: hidden; }
   font-size: var(--fs-small); }
 .footer__bar nav { display: flex; gap: var(--space-5); }
 .footer__bar a:hover { color: var(--gold-300); }
+.footer__credit-link { color: var(--gold-400); text-decoration: none; }
+.footer__credit-link:hover { color: var(--gold-300); text-decoration: underline; }
 @media (min-width: 768px)  { .footer__grid { grid-template-columns: 1.4fr 1fr 1fr; } }
 @media (min-width: 1024px) { .footer__grid { grid-template-columns: 1.6fr 1fr 1fr 1.2fr; } }
 
