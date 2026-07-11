@@ -207,6 +207,10 @@ body.no-scroll { overflow: hidden; }
     background: color-mix(in srgb, var(--surface-canvas) 96%, transparent);
     backdrop-filter: saturate(140%) blur(10px);
   }
+  /* Full-screen hero: the 720x1280 portrait shows top-to-bottom without
+     vertical cropping, and no cream gap is visible on the first screen.
+     100vh fallback first; svh (iOS 15.4+) excludes Safari's collapsing bars. */
+  .hero { min-height: 100vh; min-height: 100svh; }
   /* No dark overlay on the hero image — rely on text-shadow for legibility */
   .hero::after { background: none; }
   .hero__copy { text-shadow: 0 1px 4px rgba(0,0,0,0.7), 0 2px 14px rgba(35,31,32,0.8); }
