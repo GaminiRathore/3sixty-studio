@@ -451,3 +451,87 @@ body.no-scroll { overflow: hidden; }
 @media (min-width: 768px) {
   .cta-band { flex-direction: row; align-items: center; justify-content: space-between; }
 }
+
+/* ----------------------------------------------------------------------------
+   INSTAGRAM SECTION
+   ---------------------------------------------------------------------------- */
+.insta-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-8);
+}
+.insta-head__avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid var(--gold-400);
+  padding: 2px;
+  background: var(--surface-card);
+}
+.insta-head__meta { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.insta-head__handle {
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--fs-body-lg);
+  color: var(--text-primary);
+  text-decoration: none;
+  word-break: break-word;
+}
+.insta-head__handle:hover { color: var(--gold-400); }
+.insta-head__tag { font-size: var(--fs-small); color: var(--text-secondary); margin: 0; }
+.insta-head__follow {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+@media (max-width: 480px) {
+  .insta-head__follow { margin-left: 0; width: 100%; justify-content: center; }
+}
+
+.insta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+.insta-grid__item {
+  position: relative;
+  display: block;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: var(--surface-card);
+}
+.insta-grid__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+.insta-grid__item:hover img,
+.insta-grid__item:focus-visible img { transform: scale(1.06); }
+.insta-grid__overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cream-100);
+  background: rgba(35, 31, 32, 0.42);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+.insta-grid__item:hover .insta-grid__overlay,
+.insta-grid__item:focus-visible .insta-grid__overlay { opacity: 1; }
+
+.insta-note {
+  text-align: center;
+  font-size: var(--fs-small);
+  color: var(--text-secondary);
+  margin: var(--space-6) 0 0;
+}
